@@ -13,5 +13,5 @@ The communication with the Load Cell is realized through TCP Packages with the f
 | fsm  | ack | sets the period of the sampling |
 | nsm  | ack | sets the number of samples to be averaged |
 | zer  | ack | sets the internal timer to zero |
-| poe  | ack and stream of measurements | enables the sending of the measurements in the format :mes:(time of measurement):(meaurement with applied calibration factor):\n |
-| pod  | ack | disables the sending of the measurements in the format :mes:(time of measurement):(meaurement with applied calibration factor):\n |
+| poe  | ack and stream of measurements | enables the sending of the measurements in the format :mes:(time of measurement):(meaurement with applied calibration factor):# |
+| pod  | ack | disables the sending of the measurements in the format :mes:(time of measurement):(meaurement with applied calibration factor):# |
